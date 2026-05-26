@@ -1,0 +1,14 @@
+h2 {
+    color: aqua;
+}
+h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+body {
+background-color: gray;
+}
+h4 {
+    color: yellow;
+}
